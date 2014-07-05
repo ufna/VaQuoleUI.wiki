@@ -6,4 +6,6 @@ Wiki is in draft mode, it will be filled with next release. Stay tuned, it will 
 
 **How to package shipping build with VaQuoleUI lib support**
 
+**Performance** - if you have any issues, PM me. LOD system will be added soon.
+
 @TODO
