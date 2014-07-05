@@ -1,5 +1,7 @@
 Welcome to the VaQuoleUI wiki!
 
+!!! DRAFT !!!
+
 Wiki is in draft mode, it will be filled with next release. Stay tuned, it will be here very soon!
 
 **Why to use Web UI with UE4?**
@@ -7,5 +9,7 @@ Wiki is in draft mode, it will be filled with next release. Stay tuned, it will 
 **How to package shipping build with VaQuoleUI lib support**
 
 **Performance** - if you have any issues, PM me. LOD system will be added soon.
+
+**Difference between HUD and Scene UIs** - one is local, second can be shared
 
 @TODO
