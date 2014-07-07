@@ -1,0 +1,3 @@
+DRAFT
+
+to use https connections you shoul have OpenSSL installed (http://slproweb.com/products/Win32OpenSSL.html) for Windows. Please include its redist files with your game after packaging for shipping builds.
