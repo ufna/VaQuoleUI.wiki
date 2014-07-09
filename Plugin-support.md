@@ -17,8 +17,11 @@ Once I have a time I'll try to help you.
 
 First of all, I'm developing the plugin to use for my own projects, and needs of my projects dictate the way how plugin is developing and updating. 
 
-If you're looking for solution for commercial project, you need to be sure that it won't be temporary. On my side, I can say that today the plugin is already used in three commercial online projects (I provide personal support for them), and I don't want to stop. So, for my mind, you can give a chance to the VaQuoleUI ;)
+If you're looking for solution for commercial project, you need to be sure that it won't be temporary. On my side, I can say that today the plugin is already used in three commercial online projects (I provide [personal support](https://github.com/ufna/VaQuoleUI/wiki/Plugin-support#personal-support) for them). So, for my mind, you can give a chance to the VaQuoleUI ;)
 
 
 ## Personal support
 
+You can order **paid personal support** via e-mail / Skype / tel. on an hourly basis. Fastest way to reach me is hago@ufna.ru 
+
+Поддержка осуществляется как на английском, так и на русском языках.
