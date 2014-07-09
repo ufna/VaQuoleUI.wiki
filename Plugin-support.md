@@ -2,7 +2,7 @@
 
 VaQuoleUI is the **open-source** and **free** plugin. There are no warranty, personal support or any other **obligations** included. You're using the plugin at your own risks, AS IS.
 
-It doesn't mean that I'm ignoring feedback or requests, not at all. If you've met an issue and want to get a support:
+But it doesn't mean that I'm ignoring feedback or requests, not at all. If you've met an issue and want to get a support:
 
 1. Check the [wiki](https://github.com/ufna/VaQuoleUI/wiki) first, maybe your question is already answered.
 
