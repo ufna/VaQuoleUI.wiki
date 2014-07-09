@@ -17,7 +17,9 @@ Once I have a time I'll try to help you.
 
 First of all, I'm developing the plugin to use for my own projects, and needs of my projects dictate the way how plugin is developing and updating.
 
-If you're looking for solution for commercial project, you need to be sure that it won't be temporary and bugged. On my side, I can say that today the plugin is already used in three commercial MMO projects (I'm providing [personal support](https://github.com/ufna/VaQuoleUI/wiki/Plugin-support#personal-support) for them). For my mind, you can give a chance to the VaQuoleUI ;)
+If you're looking for solution for commercial project, you need to be sure that it won't be temporary and bugged. On my side, I can say that today the plugin is already used in three commercial MMO projects (I'm providing [personal support](https://github.com/ufna/VaQuoleUI/wiki/Plugin-support#personal-support) for them), and futher development will be continued.
+
+For my mind, you can give a chance to the VaQuoleUI ;)
 
 
 ## Personal support
