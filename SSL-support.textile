@@ -2,4 +2,4 @@ To use secured connection via SSL and open **https links** you should have [Open
 
 I'm not sure that I can legally include OpenSSL binaries with my plugin releases, that's the reason why you need to install it on your own.
 
-**Don't miss to include its redist files for the end-user with your game installer.**
+**Don't miss to include its redist files for the end-user with your game installer!**
