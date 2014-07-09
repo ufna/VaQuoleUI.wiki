@@ -1,4 +1,4 @@
-Currently the Unreal Engine 4 build system doesn't package third party DLLs, so you should add plugin dependencies and HTML5 content manually.
+Currently the Unreal Engine 4 build system doesn't package third party DLLs, so you have to make some additional steps to add plugin dependencies and HTML5 content manually.
 
 1. Check that [you've added](https://github.com/ufna/VaQuoleUI/wiki/Game-project-setup#add-to-dependencies) plugin to your project's dependencies list
 
