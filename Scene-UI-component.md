@@ -9,6 +9,19 @@ To add the component to the blueprint select `Va Quole Scene UI` in the componen
 Check [[JavaScript API|JavaScript-API]] article to know how to interact with Scene UI component to setup any gameplay events you want.
 
 
+## Scene UI setup
+
+To add UI into the scene you should make few steps:
+
+1. Create blueprint of actor with **static mesh** component
+2. Create **master material** with Texture2D parameter
+3. Add Scene UI component and **set reference** to master material
+4. On **Begin Play** event create material instance, set the UI texture as a parameter and apply to the mesh
+5. Actor is ready to be used on scene
+
+![](http://ufna.ru/github/vaquoleui/vaquoleui_material-setup.jpg)
+
+
 ## Surface mapping
 
 VaQuoleUI supports not only flat surfaces - you can use any curved surface that uses **Planar** or **Cylindrical** mapping. To handle mouse input properly set the corresponding value for `SurfaceMapping` variable in Scene UI component defaults.
