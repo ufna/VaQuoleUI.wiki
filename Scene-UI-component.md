@@ -3,7 +3,7 @@ _All images can be opened with the orinal size by RMB -> "Open image in new tab"
 ## Overview
 
 
-Check [[JavaScript API|JavaScript-API]] article to know hot interact with UI component to setup any scene logic you want.
+Check [[JavaScript API|JavaScript-API]] article to know how to interact with Scene UI component to setup any game logic you want.
 
 ## Limitations
 
