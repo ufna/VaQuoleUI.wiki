@@ -2,9 +2,9 @@ _All images can be opened with the orinal size by RMB -> "Open image in new tab"
 
 ## Overview
 
-HUD component is designed for **on-screen content** output, like classic HUD elements (status bar, chat, skills, health, etc.) or fullscreen menus (main menu, hangar, lobby, etc.).
+HUD component is designed for **on-screen content** output, like classic HUD elements (status bar, chat, skills, health, etc.) or fullscreen menus (main menu, hangar, lobby, etc.).\
 
-_I recommend to manage components of this type with your HUD blueprint._
+To add the component to the blueprint select `Va Quole HUD` in the components list. _I recommend to manage components of this type with your HUD blueprint._
 
 Being initialized HUD component is automatically registered to receive player input. If input is enabled for the component, it will automatically grab the mouse position.
 
