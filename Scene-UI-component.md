@@ -32,7 +32,7 @@ Mouse position won't be grabbed by Scene UI component itself - it should be set 
 
 Key idea of this approach is to make the mouse position input flexible and customizable. You can control the widget by camera view (classical approach for shooters), mouse screen coordinates or even projectile shooting - you just need to determine intersection point with `FHitResult` value.
 
-Check the example below of classic shooter "camera aim" controls.
+Check the classic shooter "camera aim" controls example below.
 
 ![](http://ufna.ru/github/vaquoleui/vaquoleui_mouse-lookup.jpg)
 
