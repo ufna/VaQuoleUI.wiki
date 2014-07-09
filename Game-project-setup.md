@@ -23,7 +23,7 @@ VaQuoleUI plugin requires usage of its own GameViewportClient class. I assume if
 
 ## Add to dependencies
 
-To force the plugin be built-in to your project on shipping build you should add it to the **PrivateDependencyModuleNames** section of **YourProject.Build.cs**.
+To force the plugin be linked to your project on shipping build you should add it to the **PrivateDependencyModuleNames** section of **YourProject.Build.cs**.
 
 ![](http://i.gyazo.com/9588d24dbab41fcd2e091fb010aa23d6_1.png)
 
