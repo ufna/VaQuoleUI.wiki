@@ -29,4 +29,4 @@ To force the plugin be built-in to your project on shipping build you should add
 
 ## Enjoy the plugin
 
-That's all, you've got the power. Now you can use the VaQuoleUI for your game!
+That's all, you've got the power. Now you can use the VaQuoleUI classes and components in your project!
