@@ -24,6 +24,6 @@ For my mind, you can give a chance to the VaQuoleUI ;)
 
 ## Personal support
 
-You can order **paid personal support** via e-mail / Skype / tel. on an hourly basis. Fastest way to reach me is hago@ufna.ru 
+Optionally you can order **paid personal support** via e-mail / Skype / tel. on an hourly basis. Fastest way to reach me is hago@ufna.ru 
 
 Поддержка осуществляется как на английском, так и на русском языках.
