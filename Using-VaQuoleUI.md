@@ -1,5 +1,7 @@
 DRAFT
 
+**Difference between HUD and Scene UIs** - one is local, second can be shared
+
 HowTo
 -----
 
