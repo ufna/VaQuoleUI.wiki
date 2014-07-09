@@ -17,7 +17,7 @@ To add UI into the scene you should make few steps:
 2. Create **master material** with Texture2D parameter
 3. Add Scene UI component and **set reference** to master material
 4. On **Begin Play** event create material instance, set the UI texture as a parameter and apply to the mesh
-5. Actor is ready to be used on scene
+5. Place the blueprint into the scene and launch the game
 
 ![](http://ufna.ru/github/vaquoleui/vaquoleui_material-setup.jpg)
 
