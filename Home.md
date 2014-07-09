@@ -1,6 +1,6 @@
 Welcome to the VaQuoleUI wiki!
 
-**Latest release:** **[1.0-b9 hotfix 2](https://github.com/ufna/VaQuoleUI/releases/tag/1.0-b9-fix2)**
+**Latest release:** **[1.0-b10](https://github.com/ufna/VaQuoleUI/releases/tag/1.0-b10)**
 
 ## Overview
 
