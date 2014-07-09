@@ -24,6 +24,16 @@ To add UI into the scene you should make few steps:
 
 ## Player input
 
+Scene UI doesn't receive player input by default. To enable it you should call `RegisterInput()` function once you want to start receiving input by this component.
+
+It's important to **unregister** component once it lost the player focus and no input required anymore.
+
+Mouse position won't be grabbed by Scene UI component itself - it should be set externally with `FHitResult` parameter that defines desired mouse world position. The it will be projected to the surface and transformed to the local widget XY coordinates.
+
+Key idea of this approach is to make the mouse position input flexible and customizable. You can control the widget by camera view (classical approach for shooters), mouse screen coordinates or even projectile shooting - you just need to determine intersection point with `FHitResult` value.
+
+Check the example below of classic shooter "camera aim" controls.
+
 ![](http://ufna.ru/github/vaquoleui/vaquoleui_mouse-lookup.jpg)
 
 
