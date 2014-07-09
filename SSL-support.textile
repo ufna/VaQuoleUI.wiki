@@ -2,4 +2,4 @@ To use the secured connection via SSL and enable **https links** for your web ap
 
 I'm not sure that I can legally include OpenSSL binaries with my plugin releases, that's why you need to install it on your own.
 
-**Don't miss to include its redist files for the end-user with your game installer!**
+**Don't miss to include OpenSSL redist files for the end-user with your game installer!**
