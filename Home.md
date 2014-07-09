@@ -30,7 +30,10 @@ Personally I find web UI perfect for lobby-like interfaces as hangar from World 
 
 ## Navigator
 
-This wiki is the main informational resouce for plugin. I've splited notes into few pages:
+I've splited notes into few pages:
 
-* [[Using VaQuoleUI|Using-VaQuoleUI]] - general plugin principles and usage FAQ
+* [[Using VaQuoleUI|Using-VaQuoleUI]] - general plugin usage principles and usage FAQ
 * [[Game project setup|Game-project-setup]] - how to configure your game project properly to use the plugin
+* [[Game packaging|Game-packaging]] - preparation of end-user (shipping) build requires some additional steps, don't miss it!
+
+Also you can find additional pages with useful information on the sidebar.
