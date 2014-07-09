@@ -17,10 +17,20 @@ Key Features:
 Moreover, plugin is completely **free** and available under [MIT open-source license](https://github.com/ufna/VaQuoleUI/blob/master/LICENSE). You can use it in commercial projects, you can modify anything, etc. In other words, you're in charge.
 
 
+## Why to use Web UI with UE4?
+
+There are few key ideas of using Web UI approach:
+
+1. Web application development uses a **natural, designer-oriented workflow**, proved by thousands of developers.
+2. It has very **fast iteration times** with live editing and testing independently from the game engine. No "game core" programming required while you're working on UI, and it's cool because you can work in parallel without "race conditions".
+3. **Shorten time-to-market** because of time-tested pipeline and lots of existing tools, WYSIWYG editors, libraries, frameworks and templates.
+
+Personally I find web UI perfect for lobby-like interfaces as hangar from World of Tanks.
+
 
 ## Navigator
 
 This wiki is the main informational resouce for plugin. I've splited notes into few pages:
 
-* [[Using VaQuoleUI|Using-VaQuoleUI]] will tell you about benefits using Web UI in your project and how VaQuoleUI generally works
+* [[Using VaQuoleUI|Using-VaQuoleUI]] - general plugin principles and usage FAQ
 * [[Game project setup|Game-project-setup]] - how to configure your game project properly to use the plugin
