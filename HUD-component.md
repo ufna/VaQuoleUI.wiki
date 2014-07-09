@@ -13,7 +13,7 @@ Check [[JavaScript API|JavaScript-API]] article to know hot interact with HUD, u
 
 ## Chunk system
 
-In most cases you should handle HUD elements separately because of [[performance considerations|Performance-considerations]]. For HUD component you can set its XY screen position (its necessary to grab mouse position properly), small texture size of enought resolution and then draw the chunk on its position.
+In most cases you should handle HUD elements separately because of [[performance considerations|Performance-considerations]]. For HUD component you must set its XY screen position (it's necessary to grab the mouse position properly), small texture size of enough resolution, and then draw the chunk on its position.
 
 ![](http://i.gyazo.com/597c4ab8c4c1e216219fd35ab8a68af0.png)
 ![](http://ufna.ru/github/vaquoleui/vaquoleui_chunk-hud.jpg)
