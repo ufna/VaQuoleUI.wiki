@@ -28,9 +28,9 @@ Scene UI doesn't receive player input by default. To enable it you should call `
 
 It's important to **unregister** component once it lost the player focus and no input required anymore.
 
-Mouse position won't be grabbed by Scene UI component itself - it should be set externally with `FHitResult` parameter that defines desired mouse world position. The it will be projected to the surface and transformed to the local widget XY coordinates.
+Mouse position won't be grabbed by Scene UI component itself - it should be set externally with `FHitResult` parameter that defines desired mouse world position. Then it will be projected to the surface and transformed to the local widget XY coordinates.
 
-Key idea of this approach is to make the mouse position input flexible and customizable. You can control the widget by camera view (classical approach for shooters), mouse screen coordinates or even projectile shooting - you just need to determine intersection point with `FHitResult` value.
+Key idea of this approach is to make the mouse position input flexible and customizable. You can control the widget by camera view (classical approach for shooters), mouse screen position (default for RTS) or even projectile shooting - you just need to determine intersection point with `FHitResult` value.
 
 Check the classic shooter "camera aim" controls example below.
 
