@@ -2,13 +2,13 @@
 
 one is local, second can be shared
 
-HowTo
------
+FAQ
+---
 
-> How to open *_local_* files with UIComponent?
+> How to load **local** web application with UIComponent?
 
-You should set the link as *__vaquole://__Relative/Path/To/MyPage.html*, where the path is relative to your project dir (where .uproject file is situated).
+You should set the URL as `vaquole://Relative/Path/To/MyPage.html`, where the path is relative to your project directory (where .uproject file is located).
 
-> How to open *_https_* links?
+> How to open url that requires **https** connection?
 
-/// OpenSSl for windows
+Check [[SSL support|SSL-support]] article.
