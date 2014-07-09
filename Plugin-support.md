@@ -13,11 +13,11 @@ But it doesn't mean that I'm ignoring feedback or requests, not at all. If you'v
 Once I have a time I'll try to help you.
 
 
-## Futher development
+## Production use
 
-First of all, I'm developing the plugin to use for my own projects, and needs of my projects dictate the way how plugin is developing and updating. 
+First of all, I'm developing the plugin to use for my own projects, and needs of my projects dictate the way how plugin is developing and updating.
 
-If you're looking for solution for commercial project, you need to be sure that it won't be temporary. On my side, I can say that today the plugin is already used in three commercial online projects (I provide [personal support](https://github.com/ufna/VaQuoleUI/wiki/Plugin-support#personal-support) for them). So, for my mind, you can give a chance to the VaQuoleUI ;)
+If you're looking for solution for commercial project, you need to be sure that it won't be temporary and bugged. On my side, I can say that today the plugin is already used in three commercial MMO projects (I'm providing [personal support](https://github.com/ufna/VaQuoleUI/wiki/Plugin-support#personal-support) for them). For my mind, you can give a chance to the VaQuoleUI ;)
 
 
 ## Personal support
