@@ -5,7 +5,7 @@ VaQuoleUI provides two actor components that you can use:
 1. [[VaQuoleHUDComponent|HUD-component]] - best for on-screen HUD elements or full-screen menus
 1. [[VaQuoleSceneUIComponent|Scene-UI-component]] - shoud be used to show UI directly in scene (Doom 3 style)
 
-Both components are inherited from `VaQuoleUIComponent` class and have the same core.
+Both components are inherited from `VaQuoleUIComponent` class and have the same core. **Transparent background ** is supported for both components.
 
 Common steps are:
 
