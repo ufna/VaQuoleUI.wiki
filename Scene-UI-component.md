@@ -15,7 +15,7 @@ VaQuoleUI supports not only flat surfaces - you can use any curved surface that 
 
 ![](http://ufna.ru/github/vaquoleui/vaquoleui_curved.jpg)
 
-Mesh axes direction is very important! X **must** be a forward vector:
+Mesh axes align is very important! X **must** be a forward vector:
 
 ![](http://ufna.ru/github/vaquoleui/vaquoleui_curved_vectors.jpg)
 
