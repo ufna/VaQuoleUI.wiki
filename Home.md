@@ -22,5 +22,5 @@ There are few key ideas of using Web UI approach:
 
 1. Web application development uses a **natural, designer-oriented workflow**, proved by thousands of developers.
 2. It has very **fast iteration times** with live editing and testing independently from the game engine. No "game core" programming required while you're working on UI, and it's cool because you can work in parallel without "race conditions".
-3. **Shorten time-to-market** because of time-tested pipeline and plenty of existing tool, WYSIWYG editors, libraries, frameworks and templates
+3. **Shorten time-to-market** because of time-tested pipeline and plenty of existing _tools, WYSIWYG editors, libraries, frameworks and templates_.
 
