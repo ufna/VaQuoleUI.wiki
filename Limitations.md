@@ -1,7 +1,9 @@
-DRAFT
+Current version of VaQuoleUI is based on [QWebView widget](http://qt-project.org/doc/qt-5/QWebView.html) that uses Webkit1 to render web pages. It has its own limitations, inherited by my plugin. On the other side, some features are ignored by me because I see no reasons to implement them (contact me if you do).
 
-HTML5 audio is not supported yet. Video (even with audio) works fine!
+* HTML5 audio is not supported yet. However, video (even with audio) works fine - you can test it by browsing Youtube.
 
-JS modal popups will be ignored (alert, confirm, etc. dialogs)
+* JavaScript modal popups will be ignored (alert, confirm, etc. dialogs)
 
-"_blank" pages won't be opened
+* Links with `target="_blank"` attribute won't be opened
+
+Once [QtWebEngine](http://qt-project.org/wiki/QtWebEngine) will be released, I'll use it instead of Webkit1.
