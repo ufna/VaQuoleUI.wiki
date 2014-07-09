@@ -1,5 +1,7 @@
 Welcome to the VaQuoleUI wiki!
 
+Latest release: **[1.0-b9-fix](https://github.com/ufna/VaQuoleUI/releases/tag/1.0-b9-fix)**
+
 !!! DRAFT !!!
 
 Wiki is in draft mode, it will be filled with next release. Stay tuned, it will be here very soon!
