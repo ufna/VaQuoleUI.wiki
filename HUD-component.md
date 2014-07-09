@@ -8,7 +8,7 @@ To add the component to the blueprint select `Va Quole HUD` in the components li
 
 Being initialized HUD component is automatically registered to receive player input. If input is enabled for the component, it will automatically grab the mouse position.
 
-Check [[JavaScript API|JavaScript-API]] article to know hot interact with HUD, update values and get feedback.
+Check [[JavaScript API|JavaScript-API]] article to know how to interact with HUD, update values and get feedback.
 
 
 ## Chunk system
