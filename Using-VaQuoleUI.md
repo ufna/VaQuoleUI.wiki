@@ -30,7 +30,7 @@ Check [[SSL support|SSL-support]] article.
 
 > Is transparent background supported?
 
-Yes, it is. Set `bTransparent=true` in component default. Web page background should be filled with the white color.
+Yes, it is. Set `bTransparent=true` in component defaults. Web page background should be filled with the white color.
 
 > Does VaQuoleUI support curved surfaces?
 
