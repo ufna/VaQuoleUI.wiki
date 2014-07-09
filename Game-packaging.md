@@ -6,4 +6,4 @@ Currently the Unreal Engine 4 build system doesn't package third party DLLs, so 
 
 1. Copy the **folder with your UI resources** (f.e. _UIResources_) to the top level folder of the game, next to the Binaries and Content folders.
 
-If https connection is required for your web application, ensure that you've included [[OpenSSL redistutables|SSL-support]] with your game installer.
+_If https connection is required for your web application, ensure that you've included [[OpenSSL redistutables|SSL-support]] with your game installer._
