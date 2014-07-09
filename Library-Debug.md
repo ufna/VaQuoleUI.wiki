@@ -2,7 +2,7 @@
 
 ![We need to go deeper](http://ufna.ru/github/vaquoleui/deeper.jpg)
 
-Qt-based plugin core (VaQuoleUILib project) contains one define that can make your life a bit easier.
+Qt-based plugin part contains one define that can make your life a bit easier.
 
 Add `DEFINES += VA_DEBUG` to the project's qmake config and it will add:
 
