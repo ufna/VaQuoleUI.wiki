@@ -7,7 +7,7 @@ Depending on the total resolution of web views it can result with considerable F
 
 To keep your framerate nice I recommend to follow this rules:
 
-1. Use **[chuncked HUD](https://github.com/ufna/VaQuoleUI/wiki/HUD-component#chunk-system)** instead of one big view for the whole HUD (it designed for **full-screen menus only**).
+1. Use **[chuncked HUD](https://github.com/ufna/VaQuoleUI/wiki/HUD-component#chunk-system)** instead of one big view for the whole HUD. Not-chunked approach should be used for **full-screen menus only**.
 
 1. Enable scene UI only when player is close enougth to interact with it or see it in details. **Disable it** in other case. While disabled it won't update the texture, but last view will be shown.
 
