@@ -34,7 +34,7 @@ I've splited notes into few pages:
 
 * [[Using VaQuoleUI|Using-VaQuoleUI]] - general plugin usage principles and usage FAQ
 * [[Game project setup|Game-project-setup]] - how to configure your game project properly to use the plugin
-* [[Game packaging|Game-packaging]] - preparation of end-user (shipping) build requires some additional steps, don't miss it!
+* [[Game packaging|Game-packaging]] - preparation of end-user (shipping) build **requires some additional steps**. Don't miss it to prepare your game for players!
 * [[Plugin support|Plugin-support]] - check if you have any issues or futher development questions
 
 Take a look on the right sidebar to find additional pages with useful information and plugin usage examples.
