@@ -10,7 +10,7 @@ Both components are inherited from `VaQuoleUIComponent` class and have the same 
 Common steps are:
 
 1. Add UI component to the desired blueprint
-1. Configure URL to open, texture size, input type, etc.
+1. Configure URL to open, transparency, texture size, input type, etc.
 1. Setup how and when page widget will receive input (for Scene UI primarly)
 1. Setup communication between player and widget using JavaScript calls/events
 1. Play the game
