@@ -11,7 +11,7 @@ Check [[JavaScript API|JavaScript-API]] article to know how to interact with Sce
 
 ## Surface mapping
 
-VaQuoleUI supports not only flat surfaces - you can use any curved surface that uses **Planar** or **Cylindrical** mapping. Set the corresponding value for `SurfaceMapping` variable in Scene UI component defaults.
+VaQuoleUI supports not only flat surfaces - you can use any curved surface that uses **Planar** or **Cylindrical** mapping. To handle mouse input properly set the corresponding value for `SurfaceMapping` variable in Scene UI component defaults.
 
 ![](http://ufna.ru/github/vaquoleui/vaquoleui_curved.jpg)
 
