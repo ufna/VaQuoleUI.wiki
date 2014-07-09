@@ -1,4 +1,4 @@
-To use secured connection via SSL and open **https links** you should have "OpenSSL":http://slproweb.com/products/Win32OpenSSL.html **installed** on your machine.
+To use secured connection via SSL and open **https links** you should have "OpenSSL":http://slproweb.com/products/Win32OpenSSL.html **installed** on your PC.
 
 I'm not sure that I can legally include OpenSSL binaries with my plugin releases, that's the reason why you need to install it on your own.
 
