@@ -1,3 +1,5 @@
-DRAFT
+To use secured connection via SSL and open **https links** you should have [OpenSSL](http://slproweb.com/products/Win32OpenSSL.html) **installed** on your machine.
 
-to use https connections you shoul have OpenSSL installed (http://slproweb.com/products/Win32OpenSSL.html) for Windows. Please include its redist files with your game after packaging for shipping builds.
+I'm not sure that I can legally include OpenSSL binaries with my plugin releases, that's the reason why you need to install it on your own.
+
+**Don't miss to include its redist files for the end-user with your game installer.**
