@@ -37,4 +37,4 @@ I've splited notes into few pages:
 * [[Game packaging|Game-packaging]] - preparation of end-user (shipping) build **requires some additional steps**. Don't miss it to prepare your game for players!
 * [[Plugin support|Plugin-support]] - check if you have any issues or futher development questions
 
-Also, please take a look on the right sidebar to find additional pages with useful information and plugin usage examples.
+Also, please take a look on the **right sidebar** to find additional pages with useful information and plugin usage examples.
