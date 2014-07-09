@@ -5,7 +5,7 @@ VaQuoleUI provides two actor components that you can use:
 1. [[VaQuoleHUDComponent|HUD-component]] - best for on-screen HUD elements or full-screen menus
 1. [[VaQuoleSceneUIComponent|Scene-UI-component]] - shoud be used to show UI directly in scene (Doom 3 style)
 
-Both components are inherited from `VaQuoleUIComponent` class and have the same basic functional.
+Both components are inherited from `VaQuoleUIComponent` class and have the same core.
 
 Common steps are:
 
@@ -15,7 +15,7 @@ Common steps are:
 1. Setup communication between player and widget using JavaScript calls/events
 1. Play the game
 
-Realization details depend on type of used component, because game usage purposes are different at most cases. Read more about each way by following the links above.
+Realization details depend on type of used component, because game usage purposes are different for them at most cases. Read more about each way by following the links above.
 
 
 ## FAQ
