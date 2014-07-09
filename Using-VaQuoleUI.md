@@ -1,9 +1,24 @@
-## Difference between HUD and Scene UIs
+## General principles
 
-one is local, second can be shared
+VaQuoleUI provides two actor components that you can use:
 
-FAQ
----
+1. [[VaQuoleHUDComponent|HUD-component]] - best for on-screen HUD elements or full-screen menus
+1. [[VaQuoleSceneUIComponent|Scene-UI-component]] - shoud be used to show UI directly in scene (Doom 3 style)
+
+Both components are inherited from `VaQuoleUIComponent` class and have the same basic functional.
+
+Common steps are:
+
+1. Add UI component to the desired blueprint
+1. Configure URL to open, texture size, input type, etc.
+1. Setup how and when page widget will receive input (for Scene UI primarly)
+1. Setup communication between player and widget using JavaScript calls/events
+1. Play the game
+
+Realization details depend on type of used component, because game usage purposes are different at most cases. Read more about each way by following the links above.
+
+
+## FAQ
 
 > How to load **local** web application with UIComponent?
 
