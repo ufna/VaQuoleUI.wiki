@@ -22,6 +22,11 @@ To add UI into the scene you should make few steps:
 ![](http://ufna.ru/github/vaquoleui/vaquoleui_material-setup.jpg)
 
 
+## Player input
+
+![](http://ufna.ru/github/vaquoleui/vaquoleui_mouse-lookup.jpg)
+
+
 ## Surface mapping
 
 VaQuoleUI supports not only flat surfaces - you can use any curved surface that uses **Planar** or **Cylindrical** mapping. To handle mouse input properly set the corresponding value for `SurfaceMapping` variable in Scene UI component defaults.
