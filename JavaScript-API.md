@@ -41,6 +41,8 @@ On the game side the event `FScriptEvent' will be broadcasted with two parameter
 1. `FString` **Event Name**
 1. `FString` **Event Command**
 
+Check the ConsoleCommand event example below.
+
 ![](http://ufna.ru/github/vaquoleui/vaquoleui_js-event.jpg)
 
 
