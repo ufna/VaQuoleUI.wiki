@@ -20,10 +20,12 @@ It will be the **best option** to handle large amounts of data.
 
 ## Script Commands (game -> web UI)
 
-Using `EvaluateJavaScript` node you can send JavaScript code to the web application and evaluate it. Because of asynchronous nature of VaQuoleUI plugin the return value of evaluated script can be received with the `FScriptEvalResult` event only. It has two parameters:
+Using `EvaluateJavaScript` node you can send JavaScript code to the web application and evaluate it. Because of asynchronous nature of VaQuoleUI plugin the return value of evaluated script can be received with the `FScriptEvalResult` event only.
 
-1. `FString` Eval Uuid
-1. `FString` Eval Result
+The event has two parameters:
+
+1. `FString` **Eval Uuid**
+1. `FString` **Eval Result**
 
 Being queued script command generates the Uuid that can be used to match the evaluation event with previously sent command. Despite on original type return value will be serialized to `FString`. See the example with notes below.
 
@@ -31,3 +33,13 @@ Being queued script command generates the Uuid that can be used to match the eva
 
 
 ## Script Events (web UI -> game)
+
+You can send custom events from the web application too. To send the event you should call `scriptEvent("Commands", "Message")` function of `VaQuoleWebView` object with JavaScript: `VaQuoleWebView.scriptEvent("ConsoleCommand", "showhud");`
+
+![](http://ufna.ru/github/vaquoleui/vaquoleui_js-event.jpg)
+
+
+## Script Examples
+
+Check the provided application "\VaQuoleUI\UIResources\example.html" with both ways communication examples.
+
