@@ -11,7 +11,7 @@ I'm pretty sure that it's better to write your own macroses to build the script 
 
 You can get the extra power using the **[VaRest](https://github.com/ufna/VaRest)** plugin with **blueprintable Json objects**.
 
-All values received with events from web application are serialized to `FString`. You can send them from web UI as serialized **Json string**, and then process it with VaRest as a **Json in blueprints**.
+All values received with events from web application are serialized to `FString`. You can send them from web UI as serialized **Json string**, and then process it with as a **Json in blueprints**.
 
 ![VaRest Example](http://ufna.ru/github/varest/varest_example_json_arrays.jpg)
 
