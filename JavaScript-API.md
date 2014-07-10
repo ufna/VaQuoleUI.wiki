@@ -41,5 +41,5 @@ You can send custom events from the web application too. To send the event you s
 
 ## Script Examples
 
-Check the provided application "\VaQuoleUI\UIResources\example.html" with both ways communication examples.
+Check the provided application `\VaQuoleUI\UIResources\example.html` with both ways communication examples.
 
