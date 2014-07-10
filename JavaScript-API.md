@@ -36,6 +36,11 @@ Being queued script command generates the Uuid that can be used to match the eva
 
 You can send custom events from the web application too. To send the event you should call `scriptEvent("Commands", "Message")` function of `VaQuoleWebView` object with JavaScript: `VaQuoleWebView.scriptEvent("ConsoleCommand", "showhud");`
 
+On the game side the event `FScriptEvent' will be broadcasted with two parameters:
+
+1. `FString` **Event Name**
+1. `FString` **Event Command**
+
 ![](http://ufna.ru/github/vaquoleui/vaquoleui_js-event.jpg)
 
 
