@@ -11,6 +11,8 @@ If you want to build the plugin from source code, and have no experience about i
 1. Copy **Plugins** folder from binaries archive **exactly** to your project directory.
 1. Copy **Binaries** folder from binaries archive to your **engine's installation folder** (f.e. `D:\Unreal Engine\4.2\Engine\`) to be sure that Qt dependencies (_Qt5Core.dll_) and _UE4Editor.exe_ are located in the same folder.
 
+**Binaries archive contains source code too - it's required to package projects**
+
 ### Turn on the plugin
 
 1. Open **DefaultEngine.ini**
