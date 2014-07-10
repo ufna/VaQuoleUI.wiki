@@ -11,7 +11,7 @@ I'm pretty sure that it's better to write your own macroses to build the script 
 
 Using `EvaluateJavaScript` node you can send JavaScript code to the web application and evaluate it. Because of asynchronous nature of VaQuoleUI plugin the return value of evaluated script can be received with the `FScriptEvalResult` event only.
 
-Being queued script command generates the Uuid that can be used to match the evaluation event with sent command. See the example with notes below.
+Being queued script command generates the Uuid that can be used to match the evaluation event with previously sent command. See the example with notes below.
 
 ![](http://ufna.ru/github/vaquoleui/vaquoleui_js-eval.jpg)
 
