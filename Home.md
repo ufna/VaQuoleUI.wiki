@@ -1,7 +1,5 @@
 Welcome to the VaQuoleUI wiki!
 
-**Latest release:** **[1.0-b11](https://github.com/ufna/VaQuoleUI/releases/tag/1.0-b11)** (15 July 2014)
-
 ## Overview
 
 VaQuoleUI is the **cross-platform** plugin that designed to integrate web user interfaces directly into your game. You can use it to create _complex menus for lobby, dynamic HUD elements, place UIs to the scene_ and even embed Google or any other website to the scene.
